@@ -1,0 +1,6 @@
+{
+  "name": "SimpleBooks",
+  "description": "Know Your Numbers. Grow Your Business. Simple financial intelligence empowering Ethiopian small businesses from Addis Ababa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
